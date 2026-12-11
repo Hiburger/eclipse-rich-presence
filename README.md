@@ -1,6 +1,7 @@
 # Discord Rich Presence for Eclipse (Linux/MacOS)
 
-It shows what you're working on in Eclipse as your Discord status.
+It shows what you're working on in Eclipse as your Discord status.  
+This codebase has been carefully reviewed by an human.
 
 **What you see in Discord:**
 - Details: `Editing Main.java`
